@@ -5,14 +5,14 @@
     "easy": 91,
     "medium": 48,
     "hard": 3,
-    "ranking": 1303352,
+    "ranking": 1269003,
     "streak": 105
   },
   "gfg": {
     "username": "rohitrajy62",
     "total": 154,
     "score": 354,
-    "instituteRank": 6031
+    "instituteRank": 6032
   },
   "combinedTotal": 296,
   "hackerrank": {
@@ -48,5 +48,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-28T01:10:23.731Z"
+  "updatedAt": "2026-11-28T15:08:04.852Z"
 }
