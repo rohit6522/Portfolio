@@ -200,10 +200,10 @@ function PhotoCard() {
               decoding="async"
               fetchPriority="high"
             />
-            <div className="bento-3d-lighting-overlay" aria-hidden="true" />
-            <div className="bento-3d-rim-light" aria-hidden="true" />
-            <div className="bento-3d-depth-vignette hero-photo-vignette" aria-hidden="true" />
-            <div className="bento-3d-glare-sheen" aria-hidden="true" />
+            <div className="hero-photo-lighting" aria-hidden="true" />
+            <div className="hero-photo-rim" aria-hidden="true" />
+            <div className="hero-photo-vignette" aria-hidden="true" />
+            <div className="hero-photo-glare" aria-hidden="true" />
             <span className="hero-photo-dot" />
           </div>
         </div>

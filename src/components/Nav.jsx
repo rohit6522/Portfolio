@@ -7,7 +7,7 @@ import RollingText from './RollingText'
 
 const links = [
   { href: '#top', label: 'Home' },
-{ href: '#about', label: 'About' },
+  { href: '#skills', label: 'Skills' },
   { href: '#contributions', label: 'Contributions' },
   { href: '#projects', label: 'Projects' },
   { href: '#achievements', label: 'Achievements' },
@@ -15,7 +15,7 @@ const links = [
 
 const desktopLinks = links
 const mobileLinks = links
-const sectionIds = [...links.map((l) => l.href.replace('#', '')), 'skills', 'contact']
+const sectionIds = [...links.map((l) => l.href.replace('#', '')), 'contact']
 
 export default function Nav() {
   const [showPhoto, setShowPhoto] = useState(false)
@@ -91,8 +91,7 @@ export default function Nav() {
 
           <ul className="nav-links" onMouseLeave={() => setHovered(null)}>
             {desktopLinks.map((link) => {
-             const currentSection = activeSection === 'skills' ? 'about' : activeSection
-            const isActive = hovered === link.href || (!hovered && currentSection === link.href.replace('#', ''))
+              const isActive = hovered === link.href || (!hovered && activeSection === link.href.replace('#', ''))
               return (
                 <li key={link.href} className="nav-link-item" onMouseEnter={() => setHovered(link.href)}>
                   <motion.a href={link.href} initial="rest" whileHover="hover" animate="rest">

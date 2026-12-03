@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 
 const sections = [
   { id: 'top', label: 'Home' },
-  { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'contributions', label: 'Contributions' },
   { id: 'projects', label: 'Projects' },

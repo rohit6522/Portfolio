@@ -236,7 +236,7 @@ export const projects = [
 
   // Start Fitness Training Portal project
 
-{
+  {
     title: 'Freelancely — Freelance Marketplace Platform',
     caseStudy: {
       slug: 'freelance-marketplace',
@@ -277,8 +277,8 @@ export const projects = [
       'Interactive dashboard for monitoring active contracts, bids, and earnings',
       'Responsive UI built with modern styling and component architecture',
     ],
-    images: ['/projects/Freelance/freelance.jpg','/projects/Freelance/freelance1.jpg',
-      '/projects/Freelance/freelance2.jpg','/projects/Freelance/freelance3.jpg',
+    images: ['/projects/Freelance/freelance.jpg', '/projects/Freelance/freelance1.jpg',
+      '/projects/Freelance/freelance2.jpg', '/projects/Freelance/freelance3.jpg',
       '/projects/Freelance/freelance4.jpg'
     ], // Update image paths if needed
 
@@ -380,8 +380,8 @@ export const achievements = [
     profileUrl: 'https://www.hackerrank.com/profile/rohitrajyadav651',
     badges: [
       { name: 'Python', stars: 2, icon: 'python' },
-      { name: 'SQL', stars: 1, icon: 'sql' },
-      { name: 'Java', stars: 1, icon: 'java' },
+      { name: 'SQL', stars: 2, icon: 'sql' },
+      { name: 'Java', stars: 3, icon: 'java' },
     ],
     highlight: true,
   },
@@ -459,7 +459,7 @@ export const archiveProjects = [
 
 
 
-  
+
   // {
   //   title: 'Fitness Training Portal',
   //   caseStudy: {
@@ -507,7 +507,7 @@ export const archiveProjects = [
   //   codeUrl: 'https://github.com/rohit6522/FitnessApp',
   // },
 
-  
+
   // dummy for temp
   // {
   //   title: 'AI Interview Prep Platform',
@@ -548,32 +548,6 @@ export const experience = [
 export const availability = {
   open: true,
   text: 'Open to internships and junior roles',
-}
-
-// About section (bento cards). '[' se shuru hone wali lines page par hide rehti hain.
-// Jo cheez sach nahi ya abhi nahi likhni, use '[' wali hi chhod do, card hide ho jayega.
-export const aboutBento = {
-  story:
-    'I am a B.Tech Computer Science student who enjoys turning ideas into real-world web applications. My journey started with learning programming and gradually grew into building full-stack projects using React, Node.js, and MongoDB. I enjoy solving problems, exploring new technologies, and creating clean, responsive user experiences. My goal is to become a skilled Software Engineer and build products that make a difference.',
-
-  learning: [
-    'Advanced Java & Data Structures',
-    'Problem Solving & Algorithms',
-    'System Design Fundamentals',
-    'Full-Stack Development'
-  ],
-
-  funFact:
-    'I love turning ideas into working projects and continuously challenging myself to learn something new.',
-
-  stackHighlights: [
-    'React',
-    'Node.js',
-    'MongoDB',
-    'JavaScript',
-    'Java',
-    'Tailwind CSS'
-  ],
 }
 
 // Testimonials: sirf asli quotes, aur us insaan ki permission ke saath.

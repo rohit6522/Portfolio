@@ -24,7 +24,6 @@ function buildItems(toast) {
 
   const sections = [
     ['top', 'Home', 'hero start top'],
-    ['about', 'About', 'story bio me'],
     ['skills', 'Skills', 'tech stack education experience certifications'],
     ['projects', 'Projects', 'work apps portfolio'],
     ['achievements', 'Achievements', 'milestones'],

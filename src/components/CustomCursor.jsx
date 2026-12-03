@@ -23,7 +23,7 @@ function resolveCursorState(target) {
     return { mode: label ? 'label' : 'pointer', label }
   }
 
-  if (target.closest('a, button, [role="button"], select, summary, .bento-cta, .nav-logo-link')) {
+  if (target.closest('a, button, [role="button"], select, summary, .nav-logo-link')) {
     return { mode: 'pointer', label: '' }
   }
 

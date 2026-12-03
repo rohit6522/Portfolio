@@ -24,7 +24,6 @@ export default function Footer() {
 
   const navLinks = [
     { href: '#top', label: 'Home' },
-    { href: '#about', label: 'About' },
     { href: '#skills', label: 'Skills' },
     { href: '#projects', label: 'Projects' },
     { href: '#contributions', label: 'Activity' },
