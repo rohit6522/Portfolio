@@ -101,12 +101,13 @@ export const certifications = [
     credentialUrl: 'https://drive.google.com/file/d/1LiwlqGSTLMgMGJUI5qPywbJXeOOk6VRM/view?usp=drive_link',
   },
 
-  {
-    title: 'Programming in JAVA',
-    issuer: 'iamNeo — An NIIT Venture',
-    date: 'January 2026 – May 2026',
-    credentialUrl: 'https://drive.google.com/file/d/1e6mzjtAvUEqtJ32AK41CSEFPPy_Lo3mq/view?usp=sharing',
-  },
+ {
+    title: 'Agentic AI Certified Foundations Associate',
+    issuer: 'Oracle',
+    date: 'December 2026',
+    credentialUrl: 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=18080B3E55B1F4F7BD5EE60E5A3713B337DA6FEC4B0F1BD45331BEB263939AC7',
+},
+
 ]
 
 
@@ -234,7 +235,7 @@ export const projects = [
     codeUrl: 'https://github.com/rohit6522/smart-hospital-emergency-system',
   },
 
-  // Start Fitness Training Portal project
+  // start Freelance Marketplace project
 
   {
     title: 'Freelancely — Freelance Marketplace Platform',
@@ -284,8 +285,8 @@ export const projects = [
 
     tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
 
-    liveUrl: 'https://freelance-marketplace-react.onrender.com/explore', // Add live deployment URL if available
-    codeUrl: 'https://github.com/rohit6522/Freelance-marketplace-react',
+    liveUrl: 'https://freelance-marketplace-f38u.onrender.com/', // Add live deployment URL if available
+    codeUrl: 'https://github.com/rohit6522/Freelance-marketplace',
   },
 
   // start RYDEX project
