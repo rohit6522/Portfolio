@@ -1,12 +1,12 @@
 {
   "leetcode": {
     "username": "rohit6522",
-    "total": 154,
-    "easy": 99,
+    "total": 155,
+    "easy": 100,
     "medium": 52,
     "hard": 3,
-    "ranking": 1188397,
-    "streak": 110
+    "ranking": 1172716,
+    "streak": 111
   },
   "gfg": {
     "username": "rohitrajy62",
@@ -14,7 +14,7 @@
     "score": 354,
     "instituteRank": 6038
   },
-  "combinedTotal": 308,
+  "combinedTotal": 309,
   "hackerrank": {
     "username": "rohitrajyadav651",
     "badges": [
@@ -48,5 +48,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-03T06:23:03.250Z"
+  "updatedAt": "2026-12-04T07:33:45.986Z"
 }
